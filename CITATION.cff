@@ -7,7 +7,7 @@ authors:
     family-names: Tyrninoksa
     alias: Darkfire
 repository-code: "https://github.com/Joona-t/swarm-builder-claude-cli-skill"
-license: MIT
+license-url: "https://github.com/Joona-t/swarm-builder-claude-cli-skill/blob/main/LICENSE"
 version: "2.0.0"
 date-released: "2026-03-14"
 abstract: >-
